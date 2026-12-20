@@ -48,7 +48,7 @@
 		"react-native-web": "~0.22.0"
 	},
 	"devDependencies": {
-		"@babel/core": "8.1.5",
+		"@babel/core": "8.1.9",
 		"@babel/preset-env": "8.1.5",
 		"@types/react": "~19.3.0",
 		"@types/react-native": "~0.73.0",
