@@ -43,7 +43,7 @@
 		"react-native-app-intro-slider": "4.0.4",
 		"react-native-circular-progress-indicator": "5.0.0",
 		"react-native-gesture-handler": "3.5.1",
-		"react-native-reanimated": "4.8.1",
+		"react-native-reanimated": "4.9.0",
 		"react-native-svg": "15.16.2",
 		"react-native-web": "~0.22.0"
 	},
@@ -55,7 +55,7 @@
 		"babel-plugin-module-resolver": "5.0.3",
 		"expo-modules-autolinking": "58.1.0",
 		"react-native-svg-transformer": "1.5.3",
-		"typescript": "7.0.2"
+		"typescript": "7.1.2"
 	},
 	"private": true
 }
